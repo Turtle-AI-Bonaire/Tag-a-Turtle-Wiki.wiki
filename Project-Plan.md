@@ -1,6 +1,7 @@
-<html><head></head><body><h1>Tag-a-Turtle: AI-Powered Turtle Recognition System</h1>
+<html><head></head><body><h1>Tag-a-Turtle: AI-Powered Turtle Recognition System Project Plan</h1>
 <h2>Overview</h2>
 <p>The Tag-a-Turtle project is an AI-powered turtle recognition system developed in partnership with Bonaire Turtles. Our goal is to create a reliable tool that helps researchers identify and track individual turtles from facial photographs without disturbing them in their natural habitat.</p>
+<p>This is the project plan for the 2425vj semester - Spring 2025.</p>
 <h2>Problem Statement</h2>
 <p>Current turtle identification methods face significant challenges:</p>
 <ul>
